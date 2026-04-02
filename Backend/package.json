@@ -1,0 +1,32 @@
+{
+  "name": "restaurant-website",
+  "version": "1.0.0",
+  "description": "A full-stack restaurant web application built using the MERN stack to provide users with an interactive platform for browsing menus, placing orders, and managing reservations, while offering admins complete control over menu and order management.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js "
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nishtha1107/restaurant-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Nishtha1107/restaurant-website/issues"
+  },
+  "homepage": "https://github.com/Nishtha1107/restaurant-website#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.3.1",
+    "validators": "^0.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
